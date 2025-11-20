@@ -1,5 +1,5 @@
 {
-  "name": "@datastax/astra-db-mcp",
+  "name": "@iflow-mcp/astra-db-mcp",
   "version": "1.2.0",
   "description": "",
   "type": "module",
